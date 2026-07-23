@@ -1,0 +1,11 @@
+# Tema base del dashboard: CLARO con glassmorphism (tarjetas de cristal
+# esmerilado sobre un fondo claro con degradado teal/azul sutil). El efecto
+# cristal y el degradado se aplican con CSS en dashboard.py. Requiere reinicio
+# completo de Streamlit (config.toml NO se recarga en caliente).
+[theme]
+base = "light"
+primaryColor = "#00B4D8"            # acento teal/cian (color de marca)
+backgroundColor = "#F2F7FC"         # fondo claro base (el degradado va encima en CSS)
+secondaryBackgroundColor = "#FFFFFF"  # superficies
+textColor = "#0F172A"               # texto pizarra oscuro
+font = "sans serif"

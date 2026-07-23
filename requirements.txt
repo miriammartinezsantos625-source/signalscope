@@ -1,0 +1,22 @@
+# --- Sesión 1: ingesta openFDA + base de datos ---
+requests>=2.31.0          # Cliente HTTP para llamar a las APIs REST
+python-dotenv>=1.0.0      # Cargar variables de entorno desde .env (API key openFDA)
+
+# --- Testing ---
+pytest>=8.0.0             # Framework de tests
+
+# --- Sesión 2: más fuentes de datos ---
+lxml>=5.0.0              # Parsear XML de las fichas técnicas de DailyMed
+feedparser>=6.0.0       # Leer los RSS de alertas de la FDA
+pandas>=2.0.0           # Manejo del CSV de medicamentos de la EMA
+
+# --- Sesión 5: dashboard interactivo ---
+streamlit>=1.30.0       # Convierte Python en una web interactiva
+plotly>=5.18.0          # Gráficos interactivos para el dashboard
+
+# --- Sesión 6: informes descargables ---
+python-docx>=1.1.0      # Genera documentos Word (.docx)
+reportlab>=4.0.0        # Genera documentos PDF
+
+# --- Sesiones futuras (las dejo apuntadas, aún no se usan) ---
+# APScheduler>=3.10.0    # Sesión 6: ingesta automática (más adelante)

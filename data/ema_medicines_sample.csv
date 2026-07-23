@@ -1,0 +1,6 @@
+Medicine name,Therapeutic area,International non-proprietary name (INN) / common name,Active substance,Product number,Authorisation status,ATC code,Marketing authorisation holder/company name,Decision date
+Keytruda,"Melanoma; Carcinoma, Non-Small-Cell Lung",pembrolizumab,pembrolizumab,EMEA/H/C/003820,Authorised,L01FF02,Merck Sharp & Dohme B.V.,2015-07-17
+Opdivo,"Melanoma; Carcinoma, Renal Cell",nivolumab,nivolumab,EMEA/H/C/003985,Authorised,L01FF01,Bristol-Myers Squibb Pharma EEIG,2015-06-19
+Tecentriq,"Carcinoma, Non-Small-Cell Lung; Urinary Bladder Neoplasms",atezolizumab,atezolizumab,EMEA/H/C/004143,Authorised,L01FF05,Roche Registration GmbH,2017-09-21
+Imfinzi,"Carcinoma, Non-Small-Cell Lung",durvalumab,durvalumab,EMEA/H/C/004771,Authorised,L01FF03,AstraZeneca AB,2018-09-21
+Yervoy,Melanoma,ipilimumab,ipilimumab,EMEA/H/C/002213,Authorised,L01FF04,Bristol-Myers Squibb Pharma EEIG,2011-07-13

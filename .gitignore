@@ -1,0 +1,56 @@
+# ============================================================
+# .gitignore — Lista de cosas que NUNCA se comparten/publican
+# ============================================================
+
+# --- Secretos: jamás deben salir de tu ordenador ---
+.env
+.env.local
+# Streamlit guarda sus secretos aquí cuando despliegas en Streamlit Cloud.
+# El archivo no existe hoy, pero si algún día lo creas NO debe subirse.
+.streamlit/secrets.toml
+
+# --- Bases de datos locales (se regeneran con populate_db.py) ---
+data/*.db
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Datos descargados (se vuelven a bajar de la API) ---
+data/*.csv
+# EXCEPCIÓN: este CSV de muestra SÍ se publica. Es un fixture de 904 bytes con
+# datos públicos de la EMA y tests/test_session2.py depende de él para pasar.
+!data/ema_medicines_sample.csv
+
+# --- Informes generados por la app (artefactos, no código fuente) ---
+informe_*.docx
+informe_*.pdf
+*.docx
+*.pdf
+
+# --- Archivos temporales que Python genera al ejecutar ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Entorno virtual (la "burbuja" de librerías, se reinstala con requirements.txt) ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Caché de herramientas ---
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Basura del sistema operativo y de los editores ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- Logs ---
+*.log
