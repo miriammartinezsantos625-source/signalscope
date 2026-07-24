@@ -22,6 +22,8 @@ branded **Word / PDF** report — analysing only that drug, nothing else.
 
 **License:** MIT · **Python:** 3.11+ · **Tests:** 72 passing
 
+📄 **[See a sample report](docs/sample_report.pdf)** — an example of the Word/PDF intelligence report the tool generates.
+
 ---
 
 ## What it does
