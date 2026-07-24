@@ -26,6 +26,8 @@ informe_*.docx
 informe_*.pdf
 *.docx
 *.pdf
+# EXCEPCIÓN: el informe de muestra para el portfolio SÍ se publica.
+!docs/sample_report.pdf
 
 # --- Archivos temporales que Python genera al ejecutar ---
 __pycache__/

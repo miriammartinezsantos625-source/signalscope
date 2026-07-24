@@ -436,12 +436,17 @@ def a_pdf(contenido, ruta="informe_regulatorio.pdf"):
 # 4. PINTOR PDF CON ESTILO EDITORIAL "EXCELIA" (marca de Miriam)
 # ==================================================================
 
-def a_pdf_excelia(contenido, ruta="informe_regulatorio_excelia.pdf"):
+def a_pdf_excelia(contenido, ruta="informe_regulatorio_excelia.pdf",
+                  cover_note="Confidential report · internal use"):
     """
     Pinta el MISMO contenido con el estilo editorial premium de Miriam:
     fondo cream, paleta navy/teal/coral, títulos serif con itálica teal,
     labels de sección en mayúsculas espaciadas, cajas beige y tablas
     editoriales. 'ruta' acepta una ruta o un buffer en memoria (BytesIO).
+
+    'cover_note' es la etiqueta espaciada de la portada. Por defecto marca el
+    informe como confidencial (uso interno); una muestra pública puede pasar
+    otro texto, p.ej. "Sample report · portfolio demo".
     """
     from reportlab.lib.pagesizes import A4
     from reportlab.lib.colors import HexColor, white
@@ -581,8 +586,7 @@ def a_pdf_excelia(contenido, ruta="informe_regulatorio_excelia.pdf"):
     s = []  # la "story"
 
     # Portada compacta: subtítulo espaciado + título serif con itálica teal
-    s.append(Paragraph(_espaciado("Confidential report · internal use"),
-                       est_subtitulo))
+    s.append(Paragraph(_espaciado(cover_note), est_subtitulo))
     s.append(Paragraph(
         'Regulatory '
         f'<i><font color="{EXCELIA["teal"]}">Intelligence</font></i> Report',
